@@ -77,8 +77,8 @@ I build **production-grade full-stack web applications**, **high-throughput back
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AdnanIdrisi&theme=github-compact&hide_border=true&area=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AdnanIdrisi&theme=minimal&hide_border=true&area=true" />
-    <img alt="AdnanIdrisi's GitHub Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AdnanIdrisi&theme=github-compact&hide_border=true&area=true" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdnanIdrisi/AdnanIdrisi/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdnanIdrisi/AdnanIdrisi/output/github-snake.svg" />
+    <img alt="AdnanIdrisi's GitHub Contribution Snake" src="https://raw.githubusercontent.com/AdnanIdrisi/AdnanIdrisi/output/github-snake.svg" width="100%" />
   </picture>
 </p>
