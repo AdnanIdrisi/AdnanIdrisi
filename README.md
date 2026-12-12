@@ -102,7 +102,15 @@ I build **production-grade full-stack web applications**, **high-throughput back
 
 ---
 
-### Activity
+### Stats &amp; Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="AdnanIdrisi's GitHub Stats" src="./assets/stats-dark.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
