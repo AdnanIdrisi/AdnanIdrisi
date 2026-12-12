@@ -1,34 +1,84 @@
-![MasterHead](https://camo.githubusercontent.com/ba9f3bd30647e352a3f5e1e45eb45c6ec7bad6155cd16aaedf4a426738da0ca5/68747470733a2f2f696e646f616e616c79746963612e636f6d2f7374617469632f696d616765732f62616e6e6572722e676966)
-<h1 align="center">Hi 👋, I'm Adnan Idrisi :smile:</h1>
-<h3 align="center">A student at BBD Engineering College</h3>
-
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=adnanidrisi&label=Profile%20views&color=0e75b6&style=flat" alt="adnanidrisi" /> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🔭 I’m currently working on : **Library record management system**
-
-- 🌱 I’m currently learning **Java**
-
-- 💬 Ask me about **C,C++, Python, HTML, CSS, Javascript**
-
-- 📫 How to reach me **mohammadadnanfaiz@gmail.com**
-
-- ⚡ Fun fact : **I love exploring new places.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/adnan-idrisi-a3b422257" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Mohammad Adnan" height="30" width="40" /></a>
-<a href="https://www.instagram.com/_faizul_rahman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="the_name_is_faizul" height="30" width="40" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Mohammad Adnan Idrisi — Full Stack & GenAI Developer" src="./assets/header-dark.svg" width="100%" />
+  </picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://adnanidrisi.me"><img src="https://img.shields.io/badge/Portfolio-adnanidrisi.me-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/adnanidrisi"><img src="https://img.shields.io/badge/LinkedIn-adnanidrisi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mohammadadnanfaiz@gmail.com"><img src="https://img.shields.io/badge/Email-mohammadadnanfaiz%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=AdnanIdrisi&show_icons=true&locale=en&layout=compact" alt="AdnanIdrisi" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=AdnanIdrisi&show_icons=true&locale=en" alt="AdnanIdrisi" /></p>
+### About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=AdnanIdrisi&" alt="AdnanIdrisi" /></p>
+I build **production-grade full-stack web applications**, **high-throughput backend APIs**, and **agentic GenAI systems**—bridging clean TypeScript/React interfaces, scalable Node.js/Go architectures, and practical AI workflows (RAG, AST-powered code intelligence, and real-time multimodal agents).
+
+- 🎓 **B.Tech in Computer Science Engineering & AI** *(Honors in Cyber Security)* — AKTU, Lucknow *(2022 – 2026)*
+- 🏆 **HackVerse Winner** *(NotifyHub)* & **Last Server Standing Winner** *(50K+ req/s Go + SQLite API)*
+- 🧩 **400+ LeetCode problems** solved across graphs, dynamic programming, trees, and core DSA
+
+---
+
+### Featured Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AdnanIdrisi/RepoLens">🔍 RepoLens — Code Intelligence Platform</a></h3>
+      <p>
+        Embedding-free code retrieval and Q&amp;A engine that indexes repositories in <strong>under 2 seconds</strong> without vector database overhead.
+      </p>
+      <ul>
+        <li><strong>AST + Okapi BM25:</strong> Multi-hop dependency graph mapping functions, routes, and DAOs.</li>
+        <li><strong>Domain Query Expander:</strong> Maps natural-language queries across 8 architectural categories to exact code symbols.</li>
+        <li><strong>Verified Citations:</strong> Token-budgeted context assembler powering Gemini explanations with source line citations.</li>
+      </ul>
+      <p>
+        <code>TypeScript</code> · <code>React</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>Docker</code> · <code>Gemini API</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AdnanIdrisi/Aether-whiteboard-agent">🎨 Aether — Visual Whiteboard &amp; Voice Agent</a></h3>
+      <p>
+        Real-time AI visual agent that dual-streams structured Markdown explanations and live <strong>Excalidraw</strong> architecture diagrams.
+      </p>
+      <ul>
+        <li><strong>Dual-Stream SSE:</strong> Synchronized text explanations and live architectural diagram generation via Server-Sent Events.</li>
+        <li><strong>Voice-First Loop:</strong> Web Speech API input with deduplication and async background TTS narration.</li>
+        <li><strong>Adaptive Workspace:</strong> Instant layout modes (Split 40/60, Canvas 30/70, Text 60/40) with auto-recalibrating viewports.</li>
+      </ul>
+      <p>
+        <code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>SSE</code> · <code>Web Speech API</code> · <code>Gemini API</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript` · `Java` · `C` · `Go` |
+| **Frontend** | `React.js` · `Next.js` · `Redux Toolkit` · `TanStack Query` · `Tailwind CSS` · `Figma` |
+| **Backend & Data** | `Node.js` · `Express.js` · `REST APIs` · `Microservices` · `WebSockets` · `MongoDB` · `PostgreSQL` · `Redis` |
+| **AI & GenAI** | `LangChain` · `LangGraph` · `RAG` · `MCP` · `Agentic AI` · `Gemini API` |
+| **DevOps & Cloud** | `Docker` · `Kubernetes` · `AWS` · `GitHub Actions` · `Jenkins` · `CI/CD` · `Linux` |
+
+---
+
+### Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AdnanIdrisi&theme=github-compact&hide_border=true&area=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AdnanIdrisi&theme=minimal&hide_border=true&area=true" />
+    <img alt="AdnanIdrisi's GitHub Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AdnanIdrisi&theme=github-compact&hide_border=true&area=true" width="100%" />
+  </picture>
+</p>
